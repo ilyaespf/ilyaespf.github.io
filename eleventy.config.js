@@ -49,6 +49,12 @@ export default function (eleventyConfig) {
     items.filter((i) => (i.data.competences || []).includes(key)).length
   );
 
+  // Consigne E5 : les liens vers les preuves, les documents et les sites externes s'ouvrent dans un nouvel onglet
+  eleventyConfig.addTransform("nouvel-onglet", (contenu, sortie) => {
+    if (!sortie || !sortie.endsWith(".html")) return contenu;
+    return contenu.replace(/<a\s(?![^>]*\btarget=)([^>]*\bhref="(?:https?:\/\/|\/assets\/)[^"]*"[^>]*)>/g, '<a $1 target="_blank" rel="noopener">');
+  });
+
   return {
     dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },
     markdownTemplateEngine: "njk",
