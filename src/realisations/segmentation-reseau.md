@@ -2,7 +2,7 @@
 title: Segmentation du réseau d'une mairie en VLAN
 resume: Découpage d'un réseau plat en 5 VLAN sur un switch Cisco et un routeur, avec un DHCP centralisé sur Windows Server grâce au relais DHCP.
 categorie: reseau
-ordre: 2
+ordre: 3
 contexte: Atelier professionnel (AP) en groupe, cas de la mairie d'Évreux
 periode: Septembre 2026
 outils: [Switch Cisco, Routeur, VLAN, Windows Server, DHCP, Relais DHCP]

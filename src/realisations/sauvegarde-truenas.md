@@ -2,7 +2,7 @@
 title: Serveur de sauvegarde TrueNAS
 resume: Installation d'un NAS TrueNAS avec des disques en RAID 1, partage SMB réservé à un utilisateur de sauvegarde et sauvegarde automatique d'un poste Linux chaque soir.
 categorie: reseau
-ordre: 4
+ordre: 5
 contexte: TP en formation, BTS SIO
 periode: Novembre 2026
 outils: [TrueNAS, RAID 1, ZFS, SMB, Ubuntu, cron]

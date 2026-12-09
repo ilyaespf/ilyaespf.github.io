@@ -3,7 +3,7 @@ title: Stage réseau et support chez SIQUAL
 resume: Cinq semaines dans l'équipe d'assistance d'un prestataire informatique. J'ai traité des tickets de clients, préparé des postes Windows 11 et installé un réseau UniFi avec un pare-feu Sophos.
 categorie: pro
 cadre: stage1
-ordre: 15
+ordre: 17
 contexte: Stage de 1re année de BTS SIO, tuteur M. Legrand
 periode: Du 25 mai au 26 juin 2026 (5 semaines)
 outils: [Odoo (assistance), Active Directory, Windows Server, Hyper-V, Microsoft 365, Windows 11, ESET Endpoint Security, Sophos Firewall, Sophos Connect, Ubiquiti UniFi, Microsoft Authenticator, Bitwarden, téléphonie IP Yealink]

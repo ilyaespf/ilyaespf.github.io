@@ -86,6 +86,7 @@ layout: base.njk
     <h2 id="t-contact">Me contacter</h2>
     <div class="panneau contact">
       <p class="contact__mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      {% if site.linkedin %}<p><a href="{{ site.linkedin }}">Mon profil LinkedIn</a></p>{% endif %}
       <p>{% if site.telephone %}{{ site.telephone }}<br>{% endif %}{{ site.ville }}, permis B et véhiculé</p>
     </div>
   </div>

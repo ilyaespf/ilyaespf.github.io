@@ -54,6 +54,7 @@ eleventyExcludeFromCollections: true
       <ul class="tete__contact">
         <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
         <li><a href="{{ site.url }}">{{ site.url | replace("https://", "") }}</a></li>
+        {% if site.linkedin %}<li><a href="{{ site.linkedin }}">{{ site.linkedin | replace("https://www.", "") }}</a></li>{% endif %}
         <li>{{ site.ville }}, permis B et véhiculé</li>
       </ul>
     </header>

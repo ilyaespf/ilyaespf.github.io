@@ -2,7 +2,7 @@
 title: Pare-feu pfSense et DMZ
 resume: Ajout d'une DMZ sur un pare-feu pfSense pour isoler un serveur web, avec des règles de filtrage entre le LAN, la DMZ et Internet.
 categorie: reseau
-ordre: 5
+ordre: 6
 contexte: TP en formation, BTS SIO
 periode: Novembre 2026
 outils: [pfSense, DMZ, NAT, VirtualBox, Linux]

@@ -248,6 +248,8 @@ abbr[title] { text-decoration: none; }
 .prose h3 { margin-top: 2.25rem; padding-top: 1.75rem; border-top: 1px solid var(--trait); font-size: 1.25rem; }
 .prose h2 + h3 { margin-top: 1rem; padding-top: 0; border-top: 0; }
 .prose code { padding: 0.05rem 0.3rem; border-radius: 4px; background: var(--plaque); font-size: 0.9em; overflow-wrap: anywhere; }
+.prose pre { margin: 1.25rem 0; padding: 0.9rem 1rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--plaque); overflow-x: auto; font-size: 0.85rem; line-height: 1.5; }
+.prose pre code { padding: 0; background: none; font-size: inherit; overflow-wrap: normal; }
 .note-rgpd { padding: 0.8rem 1rem; border-left: 4px solid var(--marron); background: var(--marron-pale); font-size: 0.98rem; }
 
 /* Preuves : vignettes cliquables, image entière au clic */

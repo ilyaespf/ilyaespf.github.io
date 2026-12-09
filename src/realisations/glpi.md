@@ -2,7 +2,7 @@
 title: Installation de GLPI et inventaire automatique du parc
 resume: Installation d'un serveur LAMP et de GLPI 11 sous Debian, puis déploiement de l'agent GLPI par GPO pour inventorier automatiquement les postes du domaine.
 categorie: reseau
-ordre: 3
+ordre: 4
 contexte: TP en formation, BTS SIO
 periode: Septembre à octobre 2026
 outils: [Debian, Apache, PHP, MariaDB, GLPI 11, Agent GLPI, Active Directory, GPO]

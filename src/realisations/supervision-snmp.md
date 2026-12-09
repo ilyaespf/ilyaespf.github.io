@@ -2,11 +2,11 @@
 title: Supervision des équipements réseau avec SNMP
 resume: Configuration de SNMP sur un switch et des routeurs Cisco, puis interrogation de leurs informations et réception d'alertes depuis un poste de supervision.
 categorie: reseau
-ordre: 6
+ordre: 7
 contexte: TP en formation, BTS SIO
 periode: Décembre 2026
 outils: [SNMP v2c, Cisco IOS, Packet Tracer, MIB]
-competences: [patrimoine]
+competences: [patrimoine, incidents]
 ---
 ## Objectif
 
@@ -15,7 +15,7 @@ Surveiller les équipements du réseau depuis un seul poste : connaître leur é
 ## Ce que j'ai réalisé
 
 - Configuration d'un switch en agent SNMP, avec une communauté en lecture seule, et installation d'un gestionnaire SNMP sur un poste.
-- Réception des alertes (traps) envoyées par le switch quand sa configuration change, et décodage de leurs codes (OID) : changement de configuration, fait en ligne de commande, de la running-config vers la startup-config.
+- Réception des alertes (traps) envoyées par le switch quand sa configuration change : l'administrateur est prévenu tout de suite, sans attendre qu'un utilisateur signale le problème. Décodage de leurs codes (OID) : changement de configuration, fait en ligne de commande, de la running-config vers la startup-config.
 - Sur Packet Tracer, réseau avec un switch et deux routeurs : adressage, route vers le LAN et SNMP sur chaque équipement.
 - Interrogation des 3 équipements depuis le MIB Browser : durée de fonctionnement (sysUpTime) et description du système (sysDescr).
 
