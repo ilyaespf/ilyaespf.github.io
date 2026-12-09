@@ -12,8 +12,8 @@
   "url": "https://ilyaespf.github.io",
   "docs": {
     "tableauSynthese": "/assets/docs/Tableau_synthese_E5_Ilyaes_Satirer.xlsx",
-    "attestationSiqual": "",
-    "cvPdf": "",
+    "attestationSiqual": "/assets/docs/Attestation_stage_SIQUAL_Ilyaes_Satirer.pdf",
+    "cvPdf": "/assets/docs/CV_Ilyaes_Satirer.pdf",
     "tableauSynthesePdf": "/assets/docs/Tableau_synthese_E5_Ilyaes_Satirer.pdf"
   }
 }

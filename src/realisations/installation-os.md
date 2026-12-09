@@ -2,8 +2,9 @@
 title: Installation de systèmes d'exploitation
 resume: Installation et configuration de systèmes d'exploitation sur des machines physiques et virtuelles.
 categorie: reseau
-ordre: 3
+ordre: 8
 contexte: TP en formation, BTS SIO
+periode: Septembre 2025
 outils: [Windows, Linux, Virtualisation]
 competences: [patrimoine, service]
 ---

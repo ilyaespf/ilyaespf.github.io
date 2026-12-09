@@ -1,19 +1,19 @@
-{% for cat in categories %}
-{% set items = collections.realisations | parCategorie(cat.cle) %}
+{#- Réalisations regroupées comme dans le tableau de synthèse officiel
+    (en entreprise, puis en formation). La couleur de chaque tuile indique sa catégorie. -#}
+{% for cadre in cadres %}
+{% set items = collections.realisations | parCadre(cadre.cle) %}
 {% if items.length %}
-<section class="groupe" aria-labelledby="cat-{{ cat.cle }}">
-  <h3 class="groupe__titre fil fil--{{ cat.fil }}" id="cat-{{ cat.cle }}">{{ cat.nom }}</h3>
-  <ul class="reals">
+<section class="groupe" aria-labelledby="cadre-{{ cadre.cle }}-{{ page.fileSlug or 'accueil' }}">
+  <h3 class="groupe__titre" id="cadre-{{ cadre.cle }}-{{ page.fileSlug or 'accueil' }}">{{ cadre.nom }}</h3>
+  <ul class="tuiles{% if cadre.entreprise %} tuiles--large{% endif %}">
     {% for r in items %}
-    <li class="real">
-      <a class="real__lien" href="{{ r.url }}">
-        <span class="real__titre">{{ r.data.title }}</span>
-        <span class="real__resume">{{ r.data.resume }}</span>
-      </a>
+    {% set cat = categories | trouve("cle", r.data.categorie) %}
+    <li class="tuile fil--{{ cat.fil }}">
+      <p class="tuile__cat">{% if cadre.entreprise %}En entreprise{% if r.data.periode %}, {{ r.data.periode | lower }}{% endif %}{% else %}{{ cat.nom }}{% endif %}</p>
+      <a class="tuile__titre" href="{{ r.url }}">{{ r.data.title }}</a>
+      <p class="tuile__resume">{{ r.data.resume }}</p>
       {% if r.data.competences and r.data.competences.length %}
-      <ul class="comps" aria-label="Compétences E5 mobilisées">
-        {% for c in competencesE5 %}{% if r.data.competences.includes(c.cle) %}<li title="{{ c.libelle }}">{{ c.court }}</li>{% endif %}{% endfor %}
-      </ul>
+      <p class="tuile__comps"><span class="sr">Compétences : </span>{% for c in competencesE5 %}{% if r.data.competences.includes(c.cle) %}<abbr title="{{ c.libelle }}">{{ c.code }}</abbr>{% endif %}{% endfor %}</p>
       {% endif %}
     </li>
     {% endfor %}

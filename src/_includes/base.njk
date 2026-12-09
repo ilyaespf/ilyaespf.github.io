@@ -8,20 +8,22 @@
   <meta property="og:title" content="{% if title %}{{ title }} | {% endif %}{{ site.nom }}">
   <meta property="og:description" content="{{ description or site.accroche }}">
   <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css?v={{ build.date.getTime() }}">
 </head>
-<body class="{{ bodyClass }}">
-  <a class="skip" href="#contenu">Aller au contenu</a>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
   <header class="entete">
     <div class="cadre entete__in">
-      <a class="marque" href="/">{{ site.nom }}</a>
+      <a class="marque" href="/"{% if page.url == "/" %} aria-current="page"{% endif %}><img class="marque__logo" src="/assets/favicon.svg" alt="" width="30" height="30">{{ site.nom }}</a>
       <nav aria-label="Navigation principale">
         <ul class="nav">
-          {% set liens = [["/cv/", "CV"], ["/realisations/", "Réalisations"], ["/veille/", "Veille"], ["/e5/", "Épreuve E5"]] %}
+          {% set liens = [["/cv/", "CV"], ["/realisations/stage-siqual/", "Stage"], ["/realisations/", "Réalisations"], ["/veille/", "Veille"], ["/e5/", "Portfolio E5"]] %}
           {% for l in liens %}
-          <li><a href="{{ l[0] }}"{% if page.url.startsWith(l[0]) %} aria-current="page"{% endif %}>{{ l[1] }}</a></li>
+          {% set actif = page.url == l[0] or (l[0] == "/realisations/" and page.url.startsWith(l[0]) and page.url != "/realisations/stage-siqual/") or (l[0] == "/veille/" and page.url.startsWith(l[0])) %}
+          <li><a href="{{ l[0] }}"{% if actif %} aria-current="page"{% endif %}>{{ l[1] }}</a></li>
           {% endfor %}
         </ul>
       </nav>
@@ -34,15 +36,8 @@
 
   <footer class="pied">
     <div class="cadre pied__in">
-      <div>
-        <p class="pied__nom">{{ site.nom }}</p>
-        <p>{{ site.titre }}, {{ site.ecole }}</p>
-      </div>
-      <ul class="pied__contact">
-        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-        {% if site.telephone %}<li><a href="tel:{{ site.telephone | replace(' ', '') }}">{{ site.telephone }}</a></li>{% endif %}
-        {% if site.linkedin %}<li><a href="{{ site.linkedin }}">LinkedIn</a></li>{% endif %}
-      </ul>
+      <p><strong>{{ site.nom }}</strong><br>{{ site.titre }}, {{ site.ecole }}</p>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.telephone %}<br><a href="tel:{{ site.telephone | replace(' ', '') }}">{{ site.telephone }}</a>{% endif %}{% if site.linkedin %}<br><a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}</p>
       <p class="pied__maj">Mis à jour le {{ build.date | dateLongue }}</p>
     </div>
   </footer>

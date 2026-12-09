@@ -4,11 +4,13 @@ title: CV
 permalink: /cv/
 eleventyExcludeFromCollections: true
 ---
-<section class="cadre page-tete">
-  <h1>Curriculum vitæ</h1>
-  <p>{{ site.titre }} à {{ site.ecole }}. {{ site.ville }}, permis B et véhiculé.</p>
-</section>
-
-<div class="cadre">
-{% include "cv-contenu.njk" %}
+<div class="page-tete">
+  <div class="cadre">
+    <h1 class="page__titre">Curriculum vitæ</h1>
+    <p class="page__chapo">{{ site.titre }} à {{ site.ecole }}. {{ site.ville }}, permis B et véhiculé.</p>
+    {% if site.docs.cvPdf %}<p><a class="bouton bouton--contour-sombre" href="{{ site.docs.cvPdf }}">Télécharger mon CV en PDF</a></p>{% endif %}
+  </div>
 </div>
+<section class="cadre page">
+  {% include "cv-contenu.njk" %}
+</section>

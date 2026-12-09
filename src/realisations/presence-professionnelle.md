@@ -2,9 +2,9 @@
 title: LinkedIn, portfolio, veille et recherche de stage
 resume: Création de mon profil LinkedIn, développement de ce portfolio, veille technologique en cybersécurité et démarches de recherche de stage.
 categorie: devpro
-ordre: 9
+ordre: 14
 contexte: Démarche personnelle pendant le BTS SIO
-outils: [LinkedIn, Eleventy, Google Alertes, Feedly]
+outils: [LinkedIn, Eleventy, Google Alertes, Feedly, OpenCVE]
 competences: [devpro]
 ---
 ## Objectif

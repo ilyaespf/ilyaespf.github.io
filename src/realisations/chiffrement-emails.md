@@ -2,8 +2,9 @@
 title: Chiffrement des emails
 resume: Mise en place du chiffrement des communications par email à l'aide de certificats.
 categorie: reseau
-ordre: 4
+ordre: 9
 contexte: TP en formation, BTS SIO
+periode: Mai 2026
 outils: [Certificats, Messagerie]
 competences: [patrimoine]
 ---

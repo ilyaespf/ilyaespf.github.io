@@ -1,63 +1,80 @@
 <div class="cv">
   <section class="cv__bloc" aria-labelledby="t-form">
-    <h3 class="cv__titre" id="t-form">Formation</h3>
+    <h2 id="t-form">Formation</h2>
     <ol class="frise">
-      <li><span class="frise__date">2025 à aujourd'hui</span><div><p class="frise__titre">BTS SIO, option SISR</p><p>La Châtaigneraie, Le Mesnil-Esnard</p></div></li>
-      <li><span class="frise__date">2021 à 2024</span><div><p class="frise__titre">Baccalauréat général</p><p>Lycée Marc Bloch, Val-de-Reuil</p></div></li>
+      <li><p class="frise__date">2025 à 2027</p><div><p class="frise__titre">BTS SIO, option SISR</p><p>La Châtaigneraie, Le Mesnil-Esnard. Diplôme en cours, session {{ site.session }}.</p></div></li>
+      <li><p class="frise__date">2021 à 2024</p><div><p class="frise__titre">Baccalauréat général</p><p>Lycée Marc Bloch, Val-de-Reuil</p></div></li>
     </ol>
   </section>
 
   <section class="cv__bloc" aria-labelledby="t-exp">
-    <h3 class="cv__titre" id="t-exp">Expérience professionnelle</h3>
+    <h2 id="t-exp">Expérience professionnelle</h2>
     <ol class="frise">
-      <li><span class="frise__date">Mai à juin 2026</span><div><p class="frise__titre">Stagiaire réseau et support informatique</p><p>SIQUAL, Le Petit-Quevilly. Stage de BTS SIO encadré par M. Legrand.</p></div></li>
-      <li><span class="frise__date">Juin 2025</span><div><p class="frise__titre">Agent de production (CDD)</p><p>Mottaz Industrie, Gaillon</p></div></li>
-      <li><span class="frise__date">Février à mars 2025</span><div><p class="frise__titre">Préparateur de commandes (CDD)</p><p>Intermarché, Heudebouville</p></div></li>
-      <li><span class="frise__date">Décembre 2024</span><div><p class="frise__titre">Opérateur de conditionnement (CDD)</p><p>Biopack, Val-de-Reuil</p></div></li>
-      <li><span class="frise__date">Septembre 2024 à juin 2025</span><div><p class="frise__titre">Livreur (CDI)</p><p>French Pizza, Léry</p></div></li>
+      <li class="frise__fort"><p class="frise__date">Mai à juin 2026</p><div><p class="frise__titre"><a href="/realisations/stage-siqual/">Stagiaire réseau et support informatique</a></p><p>SIQUAL, Le Petit-Quevilly. Stage de 1re année de BTS SIO, 5 semaines, tuteur M. Legrand.</p></div></li>
+      <li><p class="frise__date">Juin 2025</p><div><p class="frise__titre">Agent de production (CDD)</p><p>Mottaz Industrie, Gaillon</p></div></li>
+      <li><p class="frise__date">Février à mars 2025</p><div><p class="frise__titre">Préparateur de commandes (CDD)</p><p>Intermarché, Heudebouville</p></div></li>
+      <li><p class="frise__date">Décembre 2024</p><div><p class="frise__titre">Opérateur de conditionnement (CDD)</p><p>Biopack, Val-de-Reuil</p></div></li>
+      <li><p class="frise__date">Septembre 2024 à juin 2025</p><div><p class="frise__titre">Livreur (CDI)</p><p>French Pizza, Léry</p></div></li>
     </ol>
   </section>
 
   <section class="cv__bloc" aria-labelledby="t-comp">
-    <h3 class="cv__titre" id="t-comp">Compétences techniques</h3>
+    <h2 id="t-comp">Compétences techniques</h2>
     <ul class="cv__liste">
       <li>Installation de systèmes d'exploitation et de services (Windows, Windows Server, Debian)</li>
-      <li>Réseaux : configuration de commutateurs et de routeurs, DHCP</li>
-      <li>Gestion d'un parc informatique</li>
+      <li>Réseaux : commutateurs et routeurs, VLAN, DHCP et relais DHCP, supervision SNMP</li>
+      <li>Pare-feu pfSense : DMZ et règles de filtrage</li>
+      <li>Gestion d'un parc informatique : GLPI, inventaire automatique par GPO, tickets</li>
+      <li>Sauvegarde : NAS TrueNAS en RAID 1, sauvegarde automatique</li>
       <li>Scripts MS-DOS et PowerShell</li>
       <li>Bases de données SQL et MySQL</li>
       <li>Développement web HTML, CSS et PHP</li>
     </ul>
   </section>
 
+  <section class="cv__bloc" aria-labelledby="t-cyber">
+    <h2 id="t-cyber">Compétences en cybersécurité</h2>
+    <ul class="cv__liste">
+      <li>Confidentialité des échanges : <a href="/realisations/chiffrement-emails/">chiffrement des emails par certificats</a></li>
+      <li>Gestion des habilitations et moindre privilège : <a href="/realisations/sql-privileges/">rôles et droits SQL</a></li>
+      <li>Protection des données personnelles : certification RGPD</li>
+      <li>Bonnes pratiques de sécurité : sensibilisation ANSSI, Introduction à la cybersécurité (Cisco)</li>
+    </ul>
+  </section>
+
+  <section class="cv__bloc" aria-labelledby="t-veille-cv">
+    <h2 id="t-veille-cv">Veille technologique</h2>
+    <p>Thème : la cybersécurité, sur trois axes (attaques informatiques, sécurité des réseaux, sécurité des données). Outils : Google Alertes, Feedly, OpenCVE et LinkedIn. <a href="/veille/">Voir ma veille</a></p>
+  </section>
+
   <section class="cv__bloc cv__bloc--deux" aria-labelledby="t-lang">
     <div>
-      <h3 class="cv__titre" id="t-lang">Langues</h3>
+      <h2 id="t-lang">Langues</h2>
       <ul class="cv__liste">
         <li>Anglais : C1</li>
         <li>Espagnol : B2</li>
       </ul>
     </div>
     <div>
-      <h3 class="cv__titre">Certifications</h3>
+      <h2 id="t-certif-cv">Certifications</h2>
       <ul class="cv__liste">
-        <li>RGPD : conformité et bonnes pratiques</li>
-        <li>ANSSI : sensibilisation à la sécurité numérique</li>
-        <li>PIX : profil à 336 pix</li>
         <li>Cisco : Introduction à la cybersécurité</li>
         <li>Cisco : Introduction à l'IoT</li>
         <li>Cisco : Premiers pas avec Packet Tracer</li>
+        <li>ANSSI : sensibilisation à la sécurité numérique</li>
+        <li>RGPD : conformité et bonnes pratiques</li>
+        <li>PIX : profil à 336 pix</li>
       </ul>
     </div>
   </section>
 
   <section class="cv__bloc cv__bloc--deux" aria-labelledby="t-qual">
     <div>
-      <h3 class="cv__titre" id="t-qual">Qualités</h3>
+      <h2 id="t-qual">Qualités</h2>
       <p>Responsable, organisé, patient, dynamique, créatif et à l'écoute.</p>
     </div>
     <div>
-      <h3 class="cv__titre">Centres d'intérêt</h3>
+      <h2 id="t-loisirs">Centres d'intérêt</h2>
       <p>Informatique, lecture, football, judo.</p>
     </div>
   </section>

@@ -4,6 +4,7 @@ resume: Configuration d'un routeur et installation de Windows 11, Windows Server
 categorie: reseau
 ordre: 1
 contexte: TP en formation, BTS SIO
+periode: Septembre 2026
 outils: [Windows 11, Windows Server 2022, Debian 13, Routeur, Virtualisation]
 competences: [patrimoine, service]
 ---

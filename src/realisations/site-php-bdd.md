@@ -2,8 +2,9 @@
 title: Site web dynamique PHP et MySQL
 resume: Création d'un site dynamique en PHP connecté à une base MySQL, avec gestion de formulaires et affichage dynamique des données.
 categorie: bdd
-ordre: 6
+ordre: 11
 contexte: TP en formation, BTS SIO
+periode: Décembre 2025 à janvier 2026
 outils: [PHP, MySQL, HTML, CSS]
 competences: [presence]
 ---

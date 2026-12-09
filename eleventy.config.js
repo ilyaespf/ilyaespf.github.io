@@ -26,6 +26,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("dateCourte", fr({ day: "2-digit", month: "2-digit", year: "numeric" }));
   eleventyConfig.addFilter("dateIso", (d) => new Date(d).toISOString().slice(0, 10));
   eleventyConfig.addFilter("parCategorie", (items, cat) => items.filter((i) => i.data.categorie === cat));
+  eleventyConfig.addFilter("parCadre", (items, cadre) => items.filter((i) => i.data.cadre === cadre));
   eleventyConfig.addFilter("parAxe", (items, axe) => items.filter((i) => String(i.data.axe) === String(axe)));
   eleventyConfig.addFilter("limite", (arr, n) => arr.slice(0, n));
   eleventyConfig.addFilter("trouve", (arr, champ, valeur) =>

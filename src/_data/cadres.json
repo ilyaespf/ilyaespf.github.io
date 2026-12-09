@@ -1,0 +1,5 @@
+[
+  { "cle": "stage1", "nom": "En milieu professionnel, 1re année", "court": "En entreprise", "entreprise": true },
+  { "cle": "stage2", "nom": "En milieu professionnel, 2e année", "court": "En entreprise", "entreprise": true },
+  { "cle": "formation", "nom": "En formation", "court": "En formation", "entreprise": false }
+]

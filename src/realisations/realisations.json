@@ -1,4 +1,5 @@
 {
   "layout": "realisation.njk",
-  "permalink": "/realisations/{{ page.fileSlug }}/"
+  "permalink": "/realisations/{{ page.fileSlug }}/",
+  "cadre": "formation"
 }

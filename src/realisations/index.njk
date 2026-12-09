@@ -4,10 +4,13 @@ title: Réalisations
 permalink: /realisations/
 eleventyExcludeFromCollections: true
 ---
-<section class="cadre page-tete">
-  <h1>Réalisations</h1>
-  <p>Les TP, projets et expériences professionnelles de mon BTS SIO. Chaque fiche précise le contexte, ce que j'ai fait et les compétences de l'épreuve E5 qu'elle couvre.</p>
-</section>
-<section class="bloc cadre bloc--serre">
+<div class="page-tete">
+  <div class="cadre">
+    <h1 class="page__titre">Réalisations</h1>
+    <p class="page__chapo">Mon stage en entreprise et les TP réalisés en formation. Chaque fiche précise le contexte, l'environnement technologique, ce que j'ai fait et les compétences du bloc 1 qu'elle couvre.</p>
+  </div>
+</div>
+<section class="cadre page">
   {% include "liste-realisations.njk" %}
+  <p class="suite"><a href="/e5/#tableau">Voir le tableau de synthèse des compétences</a></p>
 </section>

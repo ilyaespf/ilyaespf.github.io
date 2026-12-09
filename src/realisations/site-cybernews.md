@@ -2,8 +2,9 @@
 title: Site CyberNews
 resume: Site d'actualités sur la cybersécurité, avec un système de publication d'articles et une mise en page responsive.
 categorie: web
-ordre: 7
+ordre: 12
 contexte: Projet en formation, BTS SIO
+periode: Depuis octobre 2025
 outils: [HTML, CSS, PHP]
 competences: [presence, projet]
 ---

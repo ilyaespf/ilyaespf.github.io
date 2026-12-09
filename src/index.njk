@@ -1,77 +1,92 @@
 ---
 layout: base.njk
-bodyClass: accueil
 ---
-<section class="hero cadre">
-  <div class="hero__id">
-    <h1 class="hero__nom">Ilyaes<br>Satirer</h1>
-    <p class="hero__titre">{{ site.titre }}</p>
-    <p class="hero__accroche">{{ site.accroche }}</p>
-    <p class="hero__actions">
-      <a class="bouton" href="#cv">Voir mon CV</a>
-      <a class="bouton bouton--clair" href="/realisations/">Mes réalisations</a>
-    </p>
-  </div>
+<section class="bandeau">
+  <div class="cadre bandeau__in">
+    <div class="bandeau__id">
+      <h1 class="bandeau__nom">Ilyaes<br>Satirer</h1>
+      <p class="bandeau__titre">Étudiant en 2e année de BTS SIO, option SISR</p>
+      <p class="bandeau__texte">Je me forme à l'administration des systèmes et des réseaux à {{ site.ecole }} : serveurs, services réseau, sécurité et gestion d'un parc informatique.</p>
+      <p class="bandeau__actions">
+        <a class="bouton bouton--plein" href="/e5/">Portfolio E5</a>
+        <a class="bouton bouton--contour-sombre" href="/cv/">Mon CV</a>
+      </p>
+    </div>
 
-  <figure class="trace" aria-label="Mon parcours, présenté comme un traceroute">
-    <div class="trace__barre" aria-hidden="true"><span></span><span></span><span></span></div>
-    <pre class="trace__corps"><code><span class="l l0"><span class="invite">$</span> traceroute ilyaes-satirer</span>
-<span class="l l1"><span class="hop">1</span>  lycee-marc-bloch.val-de-reuil      <span class="t">2021–2024</span>
-   <span class="c">bac général</span></span>
-<span class="l l2"><span class="hop">2</span>  la-chataigneraie.le-mesnil-esnard  <span class="t">2025 → auj.</span>
-   <span class="c">BTS SIO, option SISR</span></span>
-<span class="l l3"><span class="hop">3</span>  siqual.le-petit-quevilly           <span class="t">mai–juin 2026</span>
-   <span class="c">stage réseau et support</span></span>
-<span class="l l4"><span class="hop">4</span>  bts-sio.session-{{ site.session }}               <span class="t encours">en cours</span><span class="curseur" aria-hidden="true"></span></span></code></pre>
-  </figure>
+    <ol class="parcours" aria-label="Mon parcours">
+      <li class="parcours__etape parcours__etape--orange">
+        <span class="parcours__date">2021 à 2024</span>
+        <span class="parcours__titre">Baccalauréat général</span>
+        <span class="parcours__lieu">Lycée Marc Bloch, Val-de-Reuil</span>
+      </li>
+      <li class="parcours__etape parcours__etape--bleu">
+        <span class="parcours__date">Depuis 2025</span>
+        <span class="parcours__titre">BTS SIO, option SISR</span>
+        <span class="parcours__lieu">La Châtaigneraie, Le Mesnil-Esnard</span>
+      </li>
+      <li class="parcours__etape parcours__etape--marron">
+        <span class="parcours__date">Mai à juin 2026</span>
+        <span class="parcours__titre"><a href="/realisations/stage-siqual/">Stage chez SIQUAL</a></span>
+        <span class="parcours__lieu">Réseau et support, Le Petit-Quevilly</span>
+      </li>
+      <li class="parcours__etape parcours__etape--avenir">
+        <span class="parcours__date">Session {{ site.session }}</span>
+        <span class="parcours__titre">Examen du BTS</span>
+        <span class="parcours__lieu">Épreuve E5 et diplôme</span>
+      </li>
+    </ol>
+  </div>
 </section>
 
-<section class="bloc cadre" id="cv" aria-labelledby="t-cv">
-  <div class="bloc__tete bloc__tete--ligne">
-    <h2 id="t-cv">Curriculum vitæ</h2>
-    {% if site.docs.cvPdf %}<a class="bouton bouton--clair" href="{{ site.docs.cvPdf }}">Télécharger mon CV (PDF)</a>{% endif %}
+<section class="section cadre" aria-labelledby="t-docs">
+  <div class="section__tete">
+    <h2 id="t-docs">Documents de l'épreuve E5</h2>
+    <p>Les pièces demandées pour l'épreuve, à consulter ou à télécharger.</p>
   </div>
-  {% include "cv-contenu.njk" %}
+  {% include "documents-e5.njk" %}
 </section>
 
-<section class="bloc cadre" aria-labelledby="t-reals">
-  <div class="bloc__tete">
+<section class="section cadre" aria-labelledby="t-reals">
+  <div class="section__tete">
     <h2 id="t-reals">Réalisations</h2>
-    <p>TP, projets et stage réalisés pendant le BTS. Chaque fiche indique les compétences de l'épreuve E5 qu'elle couvre.</p>
+    <p>Mon stage et les TP du BTS. Chaque fiche décrit le contexte, ce que j'ai fait et les compétences du bloc 1 qu'elle couvre.</p>
   </div>
   {% include "liste-realisations.njk" %}
 </section>
 
-<section class="bloc cadre" aria-labelledby="t-veille">
-  <div class="bloc__tete">
-    <h2 id="t-veille">Veille cybersécurité</h2>
-    <p>Je suis l'actualité de la cybersécurité sur trois axes : les attaques, la sécurité des réseaux et la protection des données.</p>
+<section class="section cadre" aria-labelledby="t-veille">
+  <div class="section__tete section__tete--ligne">
+    <div>
+      <h2 id="t-veille">Veille cybersécurité</h2>
+      <p>Les attaques, la sécurité des réseaux et la protection des données.</p>
+    </div>
+    <a class="bouton bouton--contour-sombre" href="/veille/">Toute la veille ({{ collections.veille.length }} articles)</a>
   </div>
-  <ol class="articles">
+  <ul class="articles panneau">
     {% for a in collections.veille | limite(3) %}
-    <li class="article-ligne">
+    <li class="articles__ligne">
       <time datetime="{{ a.date | dateIso }}">{{ a.date | dateLongue }}</time>
-      <span class="axe axe--{{ a.data.axe }}">Axe {{ a.data.axe }}</span>
-      <a href="{{ a.url }}">{{ a.data.title }}</a>
+      <div><a href="{{ a.url }}">{{ a.data.title }}</a></div>
     </li>
     {% endfor %}
-  </ol>
-  <p><a class="lien-fort" href="/veille/">Toute la veille</a></p>
+  </ul>
 </section>
 
-<section class="bloc cadre bloc--deux" aria-labelledby="t-certifs">
+<section class="section cadre deux-col" aria-labelledby="t-certifs">
   <div>
     <h2 id="t-certifs">Certifications</h2>
-    <ul class="certifs">
-      <li><strong>RGPD</strong> Conformité et bonnes pratiques de protection des données personnelles.</li>
+    <ul class="liste-def">
+      <li><strong>Cisco Networking Academy</strong> Introduction à la cybersécurité, Introduction à l'IoT et à la transformation digitale, Premiers pas avec Cisco Packet Tracer (2026).</li>
       <li><strong>ANSSI</strong> Sensibilisation aux recommandations de l'Agence nationale de la sécurité des systèmes d'information.</li>
-      <li><strong>PIX</strong> Compétences numériques : profil à 336 pix, niveau 5 en recherche et veille d'information.</li>
-      <li><strong>Cisco Networking Academy</strong> Introduction à la cybersécurité (terminé le 14 octobre 2026), Introduction à l'IoT et à la transformation digitale (terminé le 4 novembre 2026), Premiers pas avec Cisco Packet Tracer (terminé le 29 septembre 2026).</li>
+      <li><strong>RGPD</strong> Conformité et bonnes pratiques de protection des données personnelles.</li>
+      <li><strong>PIX</strong> Profil à 336 pix, niveau 5 en recherche et veille d'information.</li>
     </ul>
   </div>
   <div>
-    <h2>Me contacter</h2>
-    <p class="contact-gros"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-    <p>{% if site.telephone %}{{ site.telephone }}<br>{% endif %}{{ site.ville }}, permis B et véhiculé</p>
+    <h2 id="t-contact">Me contacter</h2>
+    <div class="panneau contact">
+      <p class="contact__mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p>{% if site.telephone %}{{ site.telephone }}<br>{% endif %}{{ site.ville }}, permis B et véhiculé</p>
+    </div>
   </div>
 </section>

@@ -1,0 +1,41 @@
+{#- Liste des pièces jointes demandées pour l'épreuve E5.
+    Une ligne n'apparaît que si le document existe (chemin renseigné dans site.json). -#}
+<ul class="docs panneau">
+  {% if site.docs.tableauSynthese %}
+  <li class="doc">
+    <div>
+      <p class="doc__nom">Tableau de synthèse des réalisations</p>
+      <p class="doc__desc">Formulaire officiel de l'épreuve E5.</p>
+    </div>
+    <p class="doc__liens">
+      <a href="{{ site.docs.tableauSynthese }}" download>Excel</a>
+      {% if site.docs.tableauSynthesePdf %}<a href="{{ site.docs.tableauSynthesePdf }}">PDF</a>{% endif %}
+    </p>
+  </li>
+  {% endif %}
+  {% if site.docs.attestationSiqual %}
+  <li class="doc">
+    <div>
+      <p class="doc__nom">Attestation de stage de 1re année</p>
+      <p class="doc__desc">SIQUAL, Le Petit-Quevilly, du 25 mai au 26 juin 2026.</p>
+    </div>
+    <p class="doc__liens"><a href="{{ site.docs.attestationSiqual }}">PDF</a></p>
+  </li>
+  {% endif %}
+  {% if site.docs.cvPdf %}
+  <li class="doc">
+    <div>
+      <p class="doc__nom">Curriculum vitæ</p>
+      <p class="doc__desc">Version imprimable de mon CV.</p>
+    </div>
+    <p class="doc__liens"><a href="{{ site.docs.cvPdf }}">PDF</a></p>
+  </li>
+  {% endif %}
+  <li class="doc">
+    <div>
+      <p class="doc__nom">Tableau des compétences du bloc 1</p>
+      <p class="doc__desc">Stage et TP, avec un lien vers le descriptif de chaque réalisation.</p>
+    </div>
+    <p class="doc__liens"><a href="/e5/#tableau">Voir le tableau</a></p>
+  </li>
+</ul>

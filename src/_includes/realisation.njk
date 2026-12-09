@@ -1,35 +1,45 @@
 ---
 layout: base.njk
 ---
-{% set cat = null %}
-{% for c in categories %}{% if c.cle == categorie %}{% set cat = c %}{% endif %}{% endfor %}
-<article class="fiche cadre">
-  <p class="fil-ariane"><a href="/realisations/">Réalisations</a> <span aria-hidden="true">/</span> {{ cat.nom }}</p>
-  <h1 class="fiche__titre fil fil--{{ cat.fil }}">{{ title }}</h1>
-  <p class="fiche__resume">{{ resume }}</p>
+{% set cad = cadres | trouve("cle", cadre) %}
+{% set cat = categories | trouve("cle", categorie) %}
+<div class="page-tete fil--{{ cat.fil }}">
+  <div class="cadre">
+    <p class="ariane"><a href="/realisations/">Réalisations</a> / {{ cat.nom }}</p>
+    <h1 class="page__titre">{{ title }}</h1>
+    <p class="page__chapo">{{ resume }}</p>
+  </div>
+</div>
 
-  <dl class="fiche__meta">
+<article class="cadre page">
+  <dl class="meta panneau">
+    <div><dt>Cadre</dt><dd><span class="etiquette{% if cad.entreprise %} etiquette--entreprise{% endif %}">{{ cad.court }}</span></dd></div>
     {% if contexte %}<div><dt>Contexte</dt><dd>{{ contexte }}</dd></div>{% endif %}
     {% if periode %}<div><dt>Période</dt><dd>{{ periode }}</dd></div>{% endif %}
-    {% if outils and outils.length %}<div><dt>Outils et technologies</dt><dd>{{ outils | join(", ") }}</dd></div>{% endif %}
+    {% if outils and outils.length %}<div><dt>Environnement technologique</dt><dd>{{ outils | join(", ") }}</dd></div>{% endif %}
   </dl>
 
-  <div class="fiche__corps prose">
-    {{ content | safe }}
+  <div class="fiche-corps">
+    <div class="prose">
+      {{ content | safe }}
+    </div>
+
+    <aside class="comps-fiche panneau" aria-labelledby="t-comps">
+      <h2 id="t-comps">Compétences du bloc 1</h2>
+      {% if competences and competences.length %}
+      <ul class="comps-liste">
+        {% for c in competencesE5 %}
+        {% if c.cle in competences %}
+        <li><span class="comps-liste__code">{{ c.code }}</span> {{ c.libelle }}</li>
+        {% endif %}
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p class="vide">Les compétences de cette réalisation seront précisées prochainement.</p>
+      {% endif %}
+      <p class="comps-fiche__lien"><a href="/e5/#tableau">Voir le tableau complet</a></p>
+    </aside>
   </div>
 
-  <aside class="fiche__comps" aria-labelledby="t-comps">
-    <h2 id="t-comps">Compétences de l'épreuve E5</h2>
-    <ul class="grille-comps">
-      {% for c in competencesE5 %}
-      <li class="{% if c.cle in (competences or []) %}oui{% else %}non{% endif %}">
-        <span class="marque-comp" aria-hidden="true">{% if c.cle in (competences or []) %}✓{% endif %}</span>
-        <span>{{ c.libelle }}</span>
-        <span class="sr">{% if c.cle in (competences or []) %} : mobilisée{% else %} : non mobilisée{% endif %}</span>
-      </li>
-      {% endfor %}
-    </ul>
-  </aside>
-
-  <p class="retour"><a class="lien-fort" href="/realisations/">Toutes les réalisations</a></p>
+  <p class="suite"><a href="/realisations/">Retour aux réalisations</a></p>
 </article>

@@ -2,8 +2,9 @@
 title: Gestion des privilèges SQL
 resume: Gestion des droits des utilisateurs d'une base de données, création de rôles, attribution de permissions et nommage des clés.
 categorie: bdd
-ordre: 5
+ordre: 10
 contexte: TP en formation, BTS SIO
+periode: Février 2026
 outils: [SQL, MySQL]
 competences: [patrimoine]
 ---

@@ -2,8 +2,9 @@
 title: Administration d'un serveur DHCP
 resume: Mise en place d'un serveur DHCP avec des réservations d'adresses IP pour certains équipements du réseau local.
 categorie: reseau
-ordre: 2
+ordre: 7
 contexte: TP en formation, BTS SIO
+periode: Mars 2026
 outils: [DHCP, Adressage IP]
 competences: [patrimoine, service]
 ---

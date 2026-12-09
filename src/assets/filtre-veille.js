@@ -3,7 +3,7 @@
   if (!groupe) return;
   groupe.hidden = false;
   var boutons = groupe.querySelectorAll("button");
-  var lignes = document.querySelectorAll(".articles--complet .article-ligne");
+  var lignes = document.querySelectorAll(".articles--complet .articles__ligne");
   groupe.addEventListener("click", function (e) {
     var b = e.target.closest("button");
     if (!b) return;

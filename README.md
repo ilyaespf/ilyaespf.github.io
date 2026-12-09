@@ -33,6 +33,7 @@ Créer `src/realisations/nom-court.md` :
 title: Titre de la réalisation
 resume: Une ou deux phrases qui résument ce qui a été fait.
 categorie: reseau        # reseau | bdd | web | pro | devpro
+cadre: formation         # formation (par défaut) | stage1 | stage2 : en entreprise en 1re ou 2e année
 ordre: 11                # position dans la liste
 contexte: TP en formation, BTS SIO
 periode: Octobre 2026     # facultatif
