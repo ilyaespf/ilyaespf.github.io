@@ -3,7 +3,7 @@ title: Segmentation du réseau d'une mairie en VLAN
 resume: Découpage d'un réseau plat en 5 VLAN sur un switch Cisco et un routeur, avec un DHCP centralisé sur Windows Server grâce au relais DHCP.
 categorie: reseau
 ordre: 2
-contexte: Atelier professionnel (AP) en formation, cas de la mairie d'Évreux
+contexte: Atelier professionnel (AP) en groupe, cas de la mairie d'Évreux
 periode: Septembre 2026
 outils: [Switch Cisco, Routeur, VLAN, Windows Server, DHCP, Relais DHCP]
 competences: [patrimoine, projet, service]
@@ -12,7 +12,7 @@ competences: [patrimoine, projet, service]
 
 Les bâtiments de la mairie fonctionnaient sur un réseau plat. Il fallait le découper en 5 segments, chacun avec un accès à Internet : Serveurs (VLAN 36), Utilisateurs (37), Wi-Fi (38), Téléphonie (39) et Secours (40). Le réseau 192.168.30.0/24 reste celui de l'administration. Le numéro de VLAN correspond au 3e octet de l'adresse, la passerelle est en .254 et le switch en .253.
 
-C'est un atelier professionnel sur 2 semaines (8 heures) : je suis parti du cahier des charges de la mairie, j'ai relevé l'état du réseau avant de le modifier, puis j'ai avancé étape par étape en testant chaque VLAN.
+C'est un atelier professionnel réalisé en groupe sur 2 semaines (8 heures) : nous sommes partis du cahier des charges de la mairie, nous avons relevé l'état du réseau avant de le modifier, puis nous avons avancé étape par étape en testant chaque VLAN.
 
 ## Ce que j'ai réalisé
 
